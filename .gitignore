@@ -1,0 +1,22 @@
+*.idea/
+*.iml
+
+# Компиляция
+/node_modules
+/dist
+/out
+/build
+
+# Логи
+*.log
+
+# Переменные окружения
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Браузеры
+.DS_Store
+Thumbs.db
